@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "OOP1_Tatsenko/1.0.0": {
+        "runtime": {
+          "OOP1_Tatsenko.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "OOP1_Tatsenko/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
